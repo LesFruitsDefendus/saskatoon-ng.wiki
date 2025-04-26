@@ -9,10 +9,12 @@
 - from community tab (redirected to admin panel)
 - directly from admin panel 
 
+
 # Bulk admin actions
 
 - reset all properties as unauthorized ( admin/harvest/property/ )
 - export email list ( admin/member/authuser/ )
+
 
 # Dynamic content
 
