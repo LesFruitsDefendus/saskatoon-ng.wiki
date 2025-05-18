@@ -64,7 +64,7 @@ To export an email list of all users, go to the Auth users tab in the admin pane
 ![export_email_list_0](https://github.com/user-attachments/assets/63566b38-475b-41b9-83fe-9a2b91c31c23)
 
 - Click on the Checkbox on the top left of the list
-- Click on _**Select all X auth users **_
+- Click on _**Select all X auth users**_
 - In the drop down menu, select _**Export email list with selected User(s)**_
 - Click Go
 
