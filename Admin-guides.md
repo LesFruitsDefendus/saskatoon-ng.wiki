@@ -43,8 +43,26 @@ The user will receive an email with a new temporary password.
 
 2. From the Admin Panel
 
-- 
+- Go to the Auth users page in the Member section of the menu
 
+![password_reset_Admin_0](https://github.com/user-attachments/assets/0e3fafbf-4af0-46e5-993b-fca55a85b2c3)
+
+- Search for the member you want to change the password for 
+- Then click on their email address 
+
+![password_reset_Admin_1](https://github.com/user-attachments/assets/77dda783-7102-4e6e-86ba-93aa77d2c0ea)
+
+- Next, click on _**this form**_
+
+![password_reset_Admin_2](https://github.com/user-attachments/assets/0b4e1bc9-b39f-410c-96ba-5b9c7f904da2)
+
+- Now you can give them a new password
+
+![password_reset_Admin_3](https://github.com/user-attachments/assets/0565b73c-2dff-4053-84f9-1a2c45d8a767)
+
+- Return to the previous page and check the box _**Has Temporary Password**_ , this will prompt the user to change their password the next time they log in
+
+![password_reset_Admin_4](https://github.com/user-attachments/assets/959a3398-4cf6-4630-8d2a-3fe88be05d8e)
 
 # Bulk admin actions
 
@@ -74,14 +92,61 @@ To export an email list of all users, go to the Auth users tab in the admin pane
 
 ## Home page
 
-- public homepage ( admin/sitebase/pagecontent/1/change/ )
-- pickleader homepage ( admin/sitebase/pagecontent/2/change/ )
+To change the homages 
+- Go on the Page Content page in the Sitebase tab
+
+![homepage_change_0](https://github.com/user-attachments/assets/823c71ba-f145-4e99-89cc-b550be21e136)
+
+To change the public home page:
+
+- Click on _**Volunteer Home**_
+
+![public_homepage_0](https://github.com/user-attachments/assets/f6e9ba3e-7187-489f-9297-fc1ccb086d47)
+
+
+- Change the content in any of the text fields to the content you want! 
+
+![public_homepage_1](https://github.com/user-attachments/assets/d2328ee8-6ccb-4a3b-abd0-3346c6ffd4a7)
+
+To change the Pick Leader homepage 
+
+- Click on _**Pickleader Home**_
+
+![pickleader_homepage_0](https://github.com/user-attachments/assets/43d20eb3-b205-4f80-9938-a1f0f86e648b)
+
+- Change the content in any of the text fields to the content you want! 
+
+![pickleader_homepage_1](https://github.com/user-attachments/assets/fc13c4fa-c716-4b15-9ee9-4e04f1ebd4ef)
+
 
 ## Terms & Conditions
 
-- terms & conditions
-- privacy policy
+To change the terms & conditions or the privacy policy:
 
+- Go in the Page Content page in the Sitebase tab
+
+![homepage_change_0](https://github.com/user-attachments/assets/68dce1aa-1eca-4630-9b03-934484a66b82)
+
+To change the terms and conditions:
+
+- Click on _**Terms & Conditions**_ 
+
+![terms_Conditions_0](https://github.com/user-attachments/assets/8407050d-aa1c-4881-8649-a03f0eb39389)
+
+- Change the content in the text field to what you want! 
+
+![terms_Conditions_1](https://github.com/user-attachments/assets/33a50dc1-181e-4f28-9754-574b01c34d61)
+
+
+To change the privacy policy:
+
+- Click on _**Privacy Policy**_
+
+![privacy_policy_0](https://github.com/user-attachments/assets/8470e792-47bc-474a-af13-a690dc161926)
+
+- Change the content in the text field to what you want!
+
+![privacy_policy_1](https://github.com/user-attachments/assets/532d9e82-883e-4c0b-acb0-0548a7d901ef)
 
 ## Automatic emails
 
@@ -89,7 +154,17 @@ To export an email list of all users, go to the Auth users tab in the admin pane
 - describe all email types and when they are sent
 ( admin/sitebase/emailcontent/ )
 - show how to edit the content (english/french)
-- warn about reserved curly braces variable names
+
+To see the email content, click on Email Content in the Sitebase tab
+
+![email_Content_0](https://github.com/user-attachments/assets/16f04109-721a-48ad-97a3-5902b0a08cae)
+
+## Warning
+_**When changing email content, make sure not to change any of the reserved curly braces variable names.**_
+
+![curlybraces_warning](https://github.com/user-attachments/assets/d7b1b598-e094-4a2f-9799-5ad4659f6149)
+
+## Email types
 
 # Equipment points
 
