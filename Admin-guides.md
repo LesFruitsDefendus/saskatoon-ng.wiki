@@ -48,9 +48,27 @@ The user will receive an email with a new temporary password.
 
 # Bulk admin actions
 
-- reset all properties as unauthorized ( admin/harvest/property/ )
-- export email list ( admin/member/authuser/ )
+To reset all properties as unauthorized, go to the Properties tab in the Admin Panel.
 
+![reset_unauthorized_0](https://github.com/user-attachments/assets/9b6aadc6-1830-459b-b2eb-420c7fc9320f)
+
+- Click on the checkbox on the top left of the list 
+- Click on _**Select all X properties**_
+- In the Action dropdown menu, select **_De-authorize Selected Properties_** 
+- Click Go next to the menu
+
+![reset_unauthorized_01](https://github.com/user-attachments/assets/56f008d6-6052-4faa-b11d-ccbd6bbfff09)
+
+To export an email list of all users, go to the Auth users tab in the admin panel
+
+![export_email_list_0](https://github.com/user-attachments/assets/63566b38-475b-41b9-83fe-9a2b91c31c23)
+
+- Click on the Checkbox on the top left of the list
+- Click on _**Select all X auth users **_
+- In the drop down menu, select _**Export email list with selected User(s)**_
+- Click Go
+
+![export_email_list_01](https://github.com/user-attachments/assets/66a2fc98-df57-4e28-9ec0-20a2b692798a)
 
 # Dynamic content
 
@@ -75,8 +93,22 @@ The user will receive an email with a new temporary password.
 
 # Equipment points
 
-show how to mark organizations as equipment point and how to register/edit equipment 
-( admin/member/organization/add/ )
+To mark an organization as an equipment point, go to the Organizations tab in the admin panel 
+
+![equipment_point_0](https://github.com/user-attachments/assets/e665ba9b-43ec-4f65-8f48-0aa02da607d2)
+
+- Click on the organization you want to mark as an equipment point
+- Click on the checkbox _**Is Equipment Point**_ and add a comment if needed 
+
+![equipment_point_1](https://github.com/user-attachments/assets/8173665c-dd9a-40b8-ad45-eb6b84382792)
+
+- Enter the equipment available at this organization, as well as the number available
+- Click on _**save**_ to save the changes 
+
+![equipment_point_2](https://github.com/user-attachments/assets/806d0b72-1698-4f03-b34e-1824442a3993)
+
+
+
 
 # Fruit maturation dates
 
