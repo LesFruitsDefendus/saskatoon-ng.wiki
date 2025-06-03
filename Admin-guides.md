@@ -88,6 +88,8 @@ To export an email list of all users, go to the Auth users tab in the admin pane
 
 ![export_email_list_01](https://github.com/user-attachments/assets/66a2fc98-df57-4e28-9ec0-20a2b692798a)
 
+TODO: Cancel obsolete orphan harvests (e.g. filter harvests from 2024 with Orphan status and apply "Cancel selected harvests(s)" admin Action)
+
 # Dynamic content
 
 ## Home page
