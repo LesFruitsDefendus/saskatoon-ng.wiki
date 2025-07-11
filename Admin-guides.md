@@ -2,7 +2,10 @@
 
 ## Pickleader onboarding
 
-To add a new pick leader onboarding, go to the **_Admin Panel_**, in the **_User Onboarding_** section of the **_Member_** tab.
+<details> 
+<summary> Click to expand </summary>
+
+To add a new pick leader onboarding, go to the **_Admin Panel_** , in the **_User Onboarding_** section of the _**Member**_ tab.
 
 ![UserOnboarding_0](https://github.com/user-attachments/assets/840b8bd3-7079-45af-96f8-4a59d1b676b4)
 
@@ -23,8 +26,12 @@ To add a new pick leader onboarding, go to the **_Admin Panel_**, in the **_User
 ![UserOnboarding_3](https://github.com/user-attachments/assets/7fd24d29-a9aa-4912-b958-fc18d7a14b42)
 
 An email should be sent to everyone in the User Onboarding Group! 
+</details>
 
 ## Reset password
+
+<details>
+<summary> Click to expand </summary>
 
 There are two ways to reset a user's password.
 
@@ -64,7 +71,12 @@ The user will receive an email with a new temporary password.
 
 ![password_reset_Admin_4](https://github.com/user-attachments/assets/959a3398-4cf6-4630-8d2a-3fe88be05d8e)
 
+</details>
+
 # Bulk admin actions
+
+<details>
+<summary> Click to expand </summary>
 
 To reset all properties as unauthorized, go to the Properties tab in the Admin Panel.
 
@@ -90,9 +102,14 @@ To export an email list of all users, go to the Auth users tab in the admin pane
 
 TODO: Cancel obsolete orphan harvests (e.g. filter harvests from 2024 with Orphan status and apply "Cancel selected harvests(s)" admin Action)
 
+</details>
+
 # Dynamic content
 
 ## Home page
+
+<details>
+<summary> Click to expand </summary>
 
 To change the homages 
 - Go on the Page Content page in the Sitebase tab
@@ -120,8 +137,12 @@ To change the Pick Leader homepage
 
 ![pickleader_homepage_1](https://github.com/user-attachments/assets/fc13c4fa-c716-4b15-9ee9-4e04f1ebd4ef)
 
+</details>
 
 ## Terms & Conditions
+
+<details>
+<summary> Click to expand </summary>
 
 To change the terms & conditions or the privacy policy:
 
@@ -150,12 +171,14 @@ To change the privacy policy:
 
 ![privacy_policy_1](https://github.com/user-attachments/assets/532d9e82-883e-4c0b-acb0-0548a7d901ef)
 
+</details>
+
 ## Automatic emails
 
 ### Email Content
-- describe all email types and when they are sent
-( admin/sitebase/emailcontent/ )
-- show how to edit the content (english/french)
+
+<details>
+<summary> Click to Expand </summary>
 
 To see the email content, click on Email Content in the Sitebase tab
 
@@ -168,7 +191,139 @@ _**When changing email content, make sure not to change any of the reserved curl
 
 ## Email types
 
+### New Harvest Comment
+<details>
+<summary> Click to expand </summary>
+
+These emails are sent to the pick leader when a comment is made on their harvest. 
+
+To edit the content:
+* Go on the _**Email Content**_ page located under _**SITEBASE**_ in the Admin Panel
+* Click on _**New Harvest Comment**_
+* Change the content of the text boxes with the desired text. Make sure to change for both English and French 
+
+<img width="845" height="597" alt="harvest_Comment_1" src="https://github.com/user-attachments/assets/ef801475-8d90-44c2-a415-4a7bb483ac93" />
+
+
+</details>
+
+### Pickleader registration invite
+<details>
+<summary> Click to expand </summary>
+
+These emails are sent to the user when the pickleader onboarding is done by a core member. 
+
+To edit the content:
+* Go on the _**Email Content**_ page located under _**SITEBASE**_ in the Admin Panel
+* Click on _**Pickleader Registration Invite**_
+* Change the content of the text boxes with the desired text. Make sure to change for both English and French 
+
+<img width="799" height="605" alt="pickleader_registration" src="https://github.com/user-attachments/assets/97d1ca9c-2cca-4aac-b84e-e12b12b1f981" />
+
+
+</details>
+
+### Password Reset
+<details>
+<summary> Click to expand </summary>
+
+These emails are sent to the user when an admin or core member resets the password of a selected user. 
+
+To edit the content:
+* Go on the _**Email Content**_ page located under _**SITEBASE**_ in the Admin Panel
+* Click on _**Password Reset**_
+* Change the content of the text boxes with the desired text. Make sure to change for both English and French 
+
+<img width="788" height="551" alt="password_reset_email" src="https://github.com/user-attachments/assets/5fe72356-677b-4815-8412-dbe542e0b7e3" />
+
+
+</details>
+
+### New request for participation
+<details>
+<summary> Click to expand </summary>
+
+These emails are sent to the pickleaders of a selected harvest when a user wants applies to volunteer to the harvest. 
+
+To edit the content:
+* Go on the _**Email Content**_ page located under _**SITEBASE**_ in the Admin Panel
+* Click on _**New Request for Participation**_
+* Change the content of the text boxes with the desired text. Make sure to change for both English and French 
+
+<img width="759" height="606" alt="new_request" src="https://github.com/user-attachments/assets/f261472e-25d7-4fd5-a0d0-c0d918b6f89b" />
+
+
+</details>
+
+### Property was registered 
+<details>
+<summary> Click to expand </summary>
+
+These emails are sent to property owners after they register their properties and trees to be harvested. 
+
+To edit the content:
+* Go on the _**Email Content**_ page located under _**SITEBASE**_ in the Admin Panel
+* Click on _**Property was registered**_
+* Change the content of the text boxes with the desired text. Make sure to change for both English and French 
+
+<img width="771" height="606" alt="property_registered" src="https://github.com/user-attachments/assets/282b4c4e-054e-44bc-95e4-b26a061e99a4" />
+
+
+</details>
+
+### Selected picker
+<details>
+<summary> Click to expand </summary>
+
+These emails are sent to volunteers when they are selected to participate in a harvest. 
+
+To edit the content:
+* Go on the _**Email Content**_ page located under _**SITEBASE**_ in the Admin Panel
+* Click on _**Selected Picker**_
+* Change the content of the text boxes with the desired text. Make sure to change for both English and French 
+
+<img width="787" height="602" alt="selectedPicker" src="https://github.com/user-attachments/assets/0f1727eb-cf7b-4b9d-a085-0084fd15b6cb" />
+
+
+</details>
+
+### Unselected picker
+<details>
+<summary> Click to expand </summary>
+
+These emails are sent to volunteers when they haven't been selected to participate in a harvest. This occurs when enough pickers have been selected for the harvest and there are still pending applications.
+
+To edit the content:
+* Go on the _**Email Content**_ page located under _**SITEBASE**_ in the Admin Panel
+* Click on _**Unselected Pickers**_
+* Change the content of the text boxes with the desired text. Make sure to change for both English and French 
+
+<img width="807" height="609" alt="unselected" src="https://github.com/user-attachments/assets/9d25e452-11fe-4a97-a897-2bb10feb2933" />
+
+
+</details>
+
+### Rejected picker
+<details>
+<summary> Click to expand </summary>
+
+These emails are sent to volunteers when they are rejected from participating in a harvest. For this email to be sent, the pickleader must reject the applicant using the harvest page. 
+
+To edit the content:
+* Go on the _**Email Content**_ page located under _**SITEBASE**_ in the Admin Panel
+* Click on _**Rejected Picker**_
+* Change the content of the text boxes with the desired text. Make sure to change for both English and French 
+
+<img width="766" height="608" alt="rejected" src="https://github.com/user-attachments/assets/64d87cb9-74d2-402a-9610-5bb22bcb94b2" />
+
+
+</details>
+</details>
+
 # Equipment points
+
+<details>
+<summary> Click to expand </summary>
 
 To mark an organization as an equipment point, go to the Organizations tab in the admin panel 
 
@@ -184,7 +339,7 @@ To mark an organization as an equipment point, go to the Organizations tab in th
 
 ![equipment_point_2](https://github.com/user-attachments/assets/806d0b72-1698-4f03-b34e-1824442a3993)
 
-
+</details>
 
 
 # Fruit maturation dates
