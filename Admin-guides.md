@@ -78,16 +78,20 @@ The user will receive an email with a new temporary password.
 <details>
 <summary> Click to expand </summary>
 
+## Reset all properties 
+
 To reset all properties as unauthorized, go to the Properties tab in the Admin Panel.
 
 ![reset_unauthorized_0](https://github.com/user-attachments/assets/9b6aadc6-1830-459b-b2eb-420c7fc9320f)
 
 - Click on the checkbox on the top left of the list 
 - Click on _**Select all X properties**_
-- In the Action dropdown menu, select **_De-authorize Selected Properties_** 
+- In the Action dropdown menu, select **_Reset authorization on selected properties_** 
 - Click Go next to the menu
 
-![reset_unauthorized_01](https://github.com/user-attachments/assets/56f008d6-6052-4faa-b11d-ccbd6bbfff09)
+<img width="1176" height="271" alt="reset properties" src="https://github.com/user-attachments/assets/f67ad4a4-ba4c-4e9c-9576-4488f6f04c52" />
+
+## Export email list 
 
 To export an email list of all users, go to the Auth users tab in the admin panel
 
@@ -100,7 +104,32 @@ To export an email list of all users, go to the Auth users tab in the admin pane
 
 ![export_email_list_01](https://github.com/user-attachments/assets/66a2fc98-df57-4e28-9ec0-20a2b692798a)
 
-TODO: Cancel obsolete orphan harvests (e.g. filter harvests from 2024 with Orphan status and apply "Cancel selected harvests(s)" admin Action)
+## Reset terms and conditions 
+
+If you made updates to the terms and conditions and you want to force some, or all, users to re-agree to them, you can use the *_Reset selected User(s)'s T&C agreement_* 
+
+To do so, go in the Users section in the admin panel 
+
+<img width="417" height="487" alt="TC agreement location" src="https://github.com/user-attachments/assets/673d4e7d-434b-453d-8398-26c249261d6c" />
+
+Then, select the user(s) which need to re-agree to the terms and condition, and select Reset selected User(s)'s T&C agreement in the drop down menu. 
+
+<img width="1017" height="700" alt="reset TC Agreement" src="https://github.com/user-attachments/assets/4d3cd7ce-1439-43eb-87f7-fad06b241675" />
+
+## Delete obsolete orphan harvests 
+
+To delete obsolete orphan harvest, go to the harvest tab in the admin panel 
+
+<img width="417" height="353" alt="bulk remove obsolete locatation" src="https://github.com/user-attachments/assets/cb6d62be-2de6-4bcb-94e8-45ffa357a696" />
+
+Then, filter by the year you want to delete in, and by the status *_orphan_*
+
+<img width="349" height="1146" alt="bulk remove filter" src="https://github.com/user-attachments/assets/6c5b6474-c1ad-47c3-b044-9a04aded6346" />
+
+Select the harvest that you want to delete, or click on the checkbox at the top left to select all of them. In the drop down menu, select *_Delete selected harvests_* and click on *_Go_*
+
+<img width="635" height="270" alt="bulk remove how to" src="https://github.com/user-attachments/assets/7f927e6c-ec71-4924-a894-b330d1bb2c2a" />
+
 
 </details>
 
@@ -111,12 +140,12 @@ TODO: Cancel obsolete orphan harvests (e.g. filter harvests from 2024 with Orpha
 <details>
 <summary> Click to expand </summary>
 
-To change the homages 
+### To change the home pages 
 - Go on the Page Content page in the Sitebase tab
 
 ![homepage_change_0](https://github.com/user-attachments/assets/823c71ba-f145-4e99-89cc-b550be21e136)
 
-To change the public home page:
+### Public home page:
 
 - Click on _**Volunteer Home**_
 
@@ -127,7 +156,7 @@ To change the public home page:
 
 ![public_homepage_1](https://github.com/user-attachments/assets/d2328ee8-6ccb-4a3b-abd0-3346c6ffd4a7)
 
-To change the Pick Leader homepage 
+### Pick Leader home page 
 
 - Click on _**Pickleader Home**_
 
@@ -144,7 +173,7 @@ To change the Pick Leader homepage
 <details>
 <summary> Click to expand </summary>
 
-To change the terms & conditions or the privacy policy:
+### To change the terms & conditions or the privacy policy:
 
 - Go in the Page Content page in the Sitebase tab
 
@@ -161,7 +190,7 @@ To change the terms and conditions:
 ![terms_Conditions_1](https://github.com/user-attachments/assets/33a50dc1-181e-4f28-9754-574b01c34d61)
 
 
-To change the privacy policy:
+### To change the privacy policy:
 
 - Click on _**Privacy Policy**_
 
